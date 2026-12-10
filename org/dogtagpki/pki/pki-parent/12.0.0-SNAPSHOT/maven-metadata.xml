@@ -3,16 +3,16 @@
   <groupId>org.dogtagpki.pki</groupId>
   <artifactId>pki-parent</artifactId>
   <versioning>
-    <lastUpdated>20261210085354</lastUpdated>
+    <lastUpdated>20261210134902</lastUpdated>
     <snapshot>
-      <timestamp>20261210.085354</timestamp>
+      <timestamp>20261210.134902</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>12.0.0-20261210.085354-1</value>
-        <updated>20261210085354</updated>
+        <value>12.0.0-20261210.134902-1</value>
+        <updated>20261210134902</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
